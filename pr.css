@@ -1,0 +1,829 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     color: rgb(0, 0, 0);
+
+ }
+
+ html,
+ body {
+     height: 100%;
+     width: 100%;
+
+ }
+
+
+ section {
+     height: 100%;
+     width: 100%;
+     position: relative;
+ }
+
+ nav {
+    position: relative;
+    z-index: 999;
+     width: 100vw;
+     display: flex;
+     justify-content: space-between;
+     padding: 40px 40px;
+ }
+
+ .firstnav {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     font-family: "Momo Trust Display", sans-serif;
+
+ }
+
+ .firstnav h1 {
+     letter-spacing: 2px;
+     font-size: 2rem;
+
+ }
+
+ .firstnav img {
+     height: 2.5rem;
+     transform: rotate(45deg);
+ }
+
+ .secondnav {
+     display: flex;
+     align-items: center;
+     font-family: "Jost", sans-serif;
+     font-weight: lighter;
+     gap: 20px;
+
+ }
+
+ ul li {
+     color: black;
+     font-weight: 600;
+ }
+
+ .menu ul {
+     list-style: none;
+     display: flex;
+     gap: 20px;
+ }
+
+ .menulogo,
+ .cross {
+     display: none;
+     font-size: 20px;
+     cursor: pointer;
+ }
+
+ .request {
+     border: 1px solid black;
+     font-weight: 700;
+     border-radius: 10px;
+     padding: 0.7rem 0.9rem;
+     font-size: 0.8rem;
+ }
+
+
+ @media (max-width:1280px) {
+     .firstnav h1 {
+         font-size: 1.5rem;
+
+     }
+
+     .firstnav img {
+         height: 2.0rem;
+     }
+ }
+
+ @media (max-width:960px) {
+     #menubar {
+         display: none;
+     }
+
+     .menulogo {
+         display: block;
+     }
+
+     #menubar {
+         background-color: rgb(0, 0, 0);
+         border-radius: 10px;
+         color: white;
+         padding: 10px;
+         position: absolute;
+         top: 80px;
+     }
+
+     #menubar li {
+         color: white;
+     }
+
+     nav {
+         position: relative;
+     }
+
+
+ }
+
+ @media (max-width:600px) {
+     .firstnav h1 {
+         font-size: 1rem;
+
+     }
+
+     .firstnav img {
+         height: 1.5rem;
+     }
+
+     .menulogo,
+     .cross {
+         font-size: 15px;
+
+     }
+
+     .request {
+         padding: 0.5rem 0.7rem;
+
+     }
+
+ }
+
+ @media (max-width:360px) {
+     nav {
+         flex-direction: column;
+         align-items: center;
+     }
+ }
+
+
+
+
+
+ /* -------------------------------------------------------center divs---------------------------------------------------------------- */
+
+
+
+ .center {
+     height: auto;
+     width: 100%;
+     display: flex;
+     align-items: center;
+     font-family: "Jost", sans-serif;
+ }
+
+ .left,
+ .right {
+     height: 70vh;
+     width: 50%;
+     position: relative;
+     
+ }
+
+ .right {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .left h2 {
+    
+     font-size: 3rem;
+     padding: 0 14rem 0 40px;
+     font-weight: 500;
+
+ }
+
+ .left p {
+     font-size: 1.2rem;
+     padding: 3rem 6rem 0 40px;
+     font-weight: 500;
+
+ }
+
+ .book {
+     margin: 50px 0px 0 40px;
+     padding: 10px 15px;
+     border-radius: 10px;
+     font-size: 1rem;
+     background-color: black;
+     color: white;
+     border: none;
+ }
+
+ @media (max-width:1280px) {
+     .left h2 {
+         font-size: 2.5rem;
+         padding: 0 12rem 0 40px;
+
+     }
+
+     .left p {
+         font-size: 1rem;
+         padding: 3rem 2.8rem 0 40px;
+
+     }
+
+     .book {
+         font-size: 0.8rem;
+     }
+ }
+
+ .circle1,
+ .circle2,
+ .circle3 {
+     position: absolute;
+     height: 6.25rem;
+     width: 31.25rem;
+     background-color: transparent;
+     border: 2px solid black;
+     border-radius: 50%;
+     transform: rotate(30deg);
+     top: 300px;
+     right: 80px;
+
+ }
+
+ .circle2 {
+     top: 340px;
+     right: 100px;
+
+ }
+
+ .circle3 {
+     top: 270px;
+     right: 50px;
+
+ }
+
+ .horn {
+     height: 21.875rem;
+     position: absolute;
+     top: 100px;
+     right: 100px;
+     transform: rotate(-20deg);
+
+ }
+
+ .heart {
+     position: absolute;
+     top: 100px;
+     right: 100px;
+     height: 2.6rem;
+     width: 2.6rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: black;
+     border-radius: 50%;
+ }
+
+ .heart i {
+     position: absolute;
+     top: 6px;
+     color: rgb(255, 255, 255);
+     font-size: 2rem;
+ }
+
+ .play {
+     position: absolute;
+     top: 230px;
+     right: 60px;
+     height: 2.6rem;
+     width: 2.6rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: black;
+     border-radius: 50%;
+ }
+
+ .play i {
+     position: absolute;
+     top: 4px;
+     left: 7px;
+     color: rgb(255, 255, 255);
+     font-size: 2rem;
+ }
+
+ .share {
+     position: absolute;
+     top: 150px;
+     right: 40px;
+     height: 2.6rem;
+     width: 2.6rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(21, 245, 29);
+     border-radius: 50%;
+ }
+
+ .share i {
+     position: absolute;
+     top: 4px;
+     right: 7px;
+     color: rgb(0, 0, 0);
+     font-size: 2rem;
+ }
+
+ .map {
+     position: absolute;
+     top: 300px;
+     right: 60px;
+     height: 2.6rem;
+     width: 2.6rem;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(21, 245, 29);
+     border-radius: 50%;
+ }
+
+ .map i {
+     position: absolute;
+     top: 4px;
+     right: 5px;
+     color: rgb(0, 0, 0);
+     font-size: 2rem;
+ }
+
+ .bigcir {
+     height: 2rem;
+     width: 2rem;
+     background-color: black;
+     border-radius: 50%;
+     position: absolute;
+     top: 150px;
+     right: 520px
+ }
+
+ .blackcir {
+     height: 1.5rem;
+     width: 1.5rem;
+     background-color: rgb(1, 255, 35);
+     border-radius: 50%;
+     position: absolute;
+     top: 180px;
+     right: 440px;
+ }
+
+ .smallcir {
+     height: 1.1rem;
+     width: 1.1rem;
+     background-color: rgb(1, 255, 35);
+     border-radius: 50%;
+     position: absolute;
+     bottom: 165px;
+     right: 190px
+ }
+
+ .logo1 {
+     height: 3rem;
+     position: absolute;
+     top: 350px;
+     right: 500px;
+ }
+
+ .logo2 {
+     height: 2rem;
+     transform: rotate(45deg);
+     position: absolute;
+     bottom: 100px;
+     right: 400px;
+ }
+
+ .allitems {
+     width: 40vw;
+     height: 70vh;
+     position: relative;
+ }
+
+
+
+ @media (max-width:1280px) {
+
+     .left,
+     .right {
+         height: 60vh;
+     }
+
+     .circle1,
+     .circle2,
+     .circle3 {
+         height: 5rem;
+         width: 20rem;
+     }
+
+     .horn {
+         height: 15rem;
+         top: 180px;
+         right: 100px;
+     }
+
+     .heart {
+         height: 2rem;
+         width: 2rem;
+         top: 180px;
+         right: 100px;
+     }
+
+     .heart i {
+         font-size: 1.3rem;
+     }
+
+     .play {
+         height: 2rem;
+         width: 2rem;
+         top: 280px;
+         right: 60px;
+     }
+
+     .play i {
+         font-size: 1.3rem;
+     }
+
+     .share {
+         height: 2rem;
+         width: 2rem;
+         top: 220px;
+         right: 40px;
+     }
+
+     .share i {
+         font-size: 1.3rem;
+     }
+
+     .map {
+         height: 2rem;
+         width: 2rem;
+         top: 340px;
+         right: 40px;
+     }
+
+     .map i {
+         font-size: 1.3rem;
+     }
+
+     .bigcir {
+         height: 1.5rem;
+         width: 1.5rem;
+         top: 200px;
+         right: 380px
+     }
+
+     .blackcir {
+         height: 1rem;
+         width: 1rem;
+         top: 218px;
+         right: 300px;
+     }
+
+     .smallcir {
+         height: 0.8rem;
+         width: 0.8rem;
+         bottom: 180px;
+         right: 130px
+     }
+
+     .logo1 {
+         height: 2.2rem;
+         top: 350px;
+         right: 380px;
+     }
+
+     .logo2 {
+         height: 1.6rem;
+         bottom: 120px;
+         right: 320px;
+     }
+
+
+
+ }
+
+ @media (max-width:960px) {
+     .allitems {
+         width: 40vh;
+         height: 30vh;
+     }
+
+     .center {
+         flex-direction: column;
+     }
+
+     .left,
+     .right {
+         height: 30vh;
+         width: 100%;
+     }
+
+     .left h2 {
+         font-size: 2rem;
+         padding: 0 40px 0 40px;
+
+     }
+
+     .left p {
+         font-size: 0.8rem;
+         padding: 1rem 40px 0 40px;
+
+     }
+
+     .book {
+         font-size: 0.8rem;
+         margin: 20px 0px 0 40px;
+     }
+
+     .circle1,
+     .circle2,
+     .circle3 {
+         height: 2rem;
+         width: 15rem;
+
+         top: 130px;
+         right: 50px;
+
+     }
+
+     .circle2 {
+         top: 140px;
+         right: 60px;
+
+     }
+
+     .circle3 {
+         top: 150px;
+         right: 70px;
+
+     }
+
+     .horn {
+         height: 10rem;
+         top: 30px;
+         right: 80px;
+     }
+
+     .heart {
+         top: 20px;
+         right: 80px;
+         height: 1.5rem;
+         width: 1.5rem;
+     }
+
+     .heart i {
+         font-size: 0.8rem;
+     }
+
+     .play {
+         top: 80px;
+         right: 60px;
+         height: 1.5rem;
+         width: 1.5rem;
+     }
+
+     .play i {
+
+         font-size: 0.9rem;
+     }
+
+     .share {
+         top: 50px;
+         right: 40px;
+         height: 1.5rem;
+         width: 1.5rem;
+     }
+
+     .share i {
+         font-size: 0.9rem;
+     }
+
+     .map {
+         top: 120px;
+         right: 50px;
+         height: 1.5rem;
+         width: 1.5rem;
+     }
+
+     .map i {
+         font-size: 0.9rem;
+     }
+
+     .bigcir {
+         height: 1.4rem;
+         width: 1.4rem;
+         top: 50px;
+         left: 30px;
+     }
+
+     .blackcir {
+         height: 1.1rem;
+         width: 1.1rem;
+         top: 80px;
+         left: 60px;
+     }
+
+     .smallcir {
+         height: 0.8rem;
+         width: 0.8rem;
+         bottom: 55px;
+         right: 90px
+     }
+
+     .logo1 {
+         height: 2rem;
+         top: 140px;
+         left: 30px;
+     }
+
+     .logo2 {
+         height: 1.5rem;
+         bottom: 30px;
+         left: 85px;
+     }
+
+
+ }
+
+ @media (max-width:600px) {
+     .left h2 {
+         font-size: 1.5rem;
+         padding: 0 40px 0 40px;
+
+     }
+
+     .left p {
+         font-size: 0.7rem;
+         padding: 1rem 40px 0 40px;
+
+     }
+
+     .book {
+         font-size: 0.7rem;
+         margin: 20px 0px 0 40px;
+     }
+ }
+
+
+ /* --------------------------------------------------------------------logos----------------------------------------------------------- */
+
+
+
+
+
+
+ .amazon {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 100px;
+        display: flex;
+        align-items: center;
+    }
+    .dribbble{
+        align-items: center;
+        display: flex;
+        justify-content: center;
+width: 100%;
+        height: 100px;
+        position: relative;
+    }
+    .hubspot {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        
+        align-items: center;
+        width: 100%;
+        height: 100px;
+        position: relative;
+    }
+    .notion {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 100px;
+        position: relative;
+    }
+    .netflix{
+        align-items: center;
+width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        position: relative;
+    }
+    .zoom{
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 100px;
+        position: relative;
+    }
+    .companylogo{
+        justify-content: center;
+        display: flex;
+        height: auto;
+        padding:0 40px;
+        gap:10px;
+        width: 100%;
+    }
+
+    .amazon img {
+        height: 5vw;
+    }
+    .dribbble img {
+        height: 10vw;
+        position: relative;
+    }
+    .hubspot img {
+        height: 3vw;
+        position: relative;
+    }
+    .notion img {
+        height: 4vw;
+    }
+    .netflix img {
+        height: 2.5vw;
+        position: relative;
+    }
+    .zoom img {
+        height: 3vw;
+        position: relative;
+    }
+
+    @media (max-width:1280px) {
+        .companylogo{
+        display: grid;
+        justify-content: center;
+        grid-template-columns: 1fr 1fr 1fr;
+        
+    }
+    .amazon img {
+        height: 8vw;
+    }
+    .dribbble img {
+        height: 15vw;
+    }
+    .hubspot img {
+        height:4.5vw;
+    }
+    .notion img {
+        height: 6vw;
+    }
+    .netflix img {
+        height: 4vw;
+    }
+    .zoom img {
+        height: 4.5vw;
+    }
+
+    }
+    @media (max-width:960px) {
+        .companylogo{
+        grid-template-columns: 1fr 1fr;
+        
+    }
+    .amazon img {
+        height: 12vw;
+    }
+    .dribbble img {
+        height: 17vw;
+    }
+    .hubspot img {
+        height:5.5vw;
+    }
+    .notion img {
+        height: 7.5vw;
+    }
+    .netflix img {
+        height: 5.5vw;
+    }
+    .zoom img {
+        height: 5.5vw;
+    }
+
+    }
+    @media (max-width:600px) {
+
+    .amazon img {
+        height: 15vw;
+    }
+    .dribbble img {
+        height: 22vw;
+    }
+    .hubspot img {
+        height:7vw;
+    }
+    .notion img {
+        height: 9vw;
+    }
+    .netflix img {
+        height: 7vw;
+    }
+    .zoom img {
+        height: 7vw;
+    }
+
+    }
